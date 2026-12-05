@@ -22,4 +22,4 @@ Agente de Inteligência Artificial concebido para apoiar e orientar os cidadãos
 - **[Henrique Avelino Vieira]** - Responsável Pela Base de Conhecimento
 - **[Maravilha Luengo Garcia]** - Responsável pela Aplicação e Interface
 - **[Miguel Alberto António Vila]** - Responsável pelos Testes e Documentação 
-- **[Nome do Membro 3]** – Desenvolvi- **[Nome do Membro 4]** – Testes com utilizadores reais, registo de métricas e redação do relatório
+- **[Nome do Membro 3]** – Desenvolvi- **[Nome do Membro 4]** – Testes com utilizadores r
